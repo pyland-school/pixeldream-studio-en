@@ -1,4 +1,4 @@
-# Alexadner Light — protagonist 🧙
+# Alexander Light — protagonist 🧙
 
 **Age:** 19  
 **Class:** Apprentice mage  
